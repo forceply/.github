@@ -22,21 +22,23 @@
 
 ## Build with ForcePly
 
-| Library | What it provides | Get started |
+| Library | What it provides | Explore |
 | :-- | :-- | :-- |
-| [**GigaChess**](https://github.com/forceply/gigachess) | Pure TypeScript chess rules, legal moves, game processing and binary replay. | [npm](https://www.npmjs.com/package/gigachess) |
-| [**GigaChess Rust**](https://github.com/forceply/gigachess-rs) | Native Rust chess rules, bitboards, Chess960 and position/replay primitives. | [crates.io](https://crates.io/crates/gigachess) · [docs.rs](https://docs.rs/gigachess) |
-| [**GigaBoard**](https://github.com/forceply/gigaboard) | Accessible React chessboard with keyboard and screen-reader support, animation and server rendering. | [npm](https://www.npmjs.com/package/gigaboard) · [Try it](https://forceply.com/playground) |
-| [**ChessDB**](https://github.com/forceply/chessdb) | Storage-independent Rust chess database contracts, typed queries, execution helpers and driver conformance. | [crates.io](https://crates.io/crates/chessdb) · [docs.rs](https://docs.rs/chessdb) |
-| [**CBVault**](https://github.com/itshak/cbvault) | Native read-only Rust library and CLI for ChessBase databases, opening books, archives, search and PGN export. | [crates.io](https://crates.io/crates/cbvault) · [docs.rs](https://docs.rs/cbvault) |
+| [**GigaChess (JS/TS)**](https://github.com/forceply/gigachess) | Pure TypeScript rules, legal moves, game processing and binary replay. | [Project](https://forceply.com/libraries/gigachess) · [npm](https://www.npmjs.com/package/gigachess) |
+| [**GigaChess Rust**](https://github.com/forceply/gigachess-rs) | Native rules, bitboards, Chess960 and compact replay primitives. | [Project](https://forceply.com/libraries/gigachess) · [crates.io](https://crates.io/crates/gigachess) |
+| [**GigaBoard**](https://github.com/forceply/gigaboard) | Accessible React chessboard, animation and server rendering. | [Project](https://forceply.com/libraries/gigaboard) · [npm](https://www.npmjs.com/package/gigaboard) |
+| [**ChessDB**](https://github.com/forceply/chessdb) | Shared Rust database contracts, typed queries and execution primitives. | [Project](https://forceply.com/libraries/chessdb) · [crates.io](https://crates.io/crates/chessdb) |
+| [**CBVault**](https://github.com/itshak/cbvault) | Native read-only ChessBase databases, opening books and archives. | [Project](https://forceply.com/libraries/cbvault) · [crates.io](https://crates.io/crates/cbvault) |
+| [**PgnVault**](https://github.com/forceply/pgnvault) | Fast, lossless PGN processing; streaming, legal replay and editable PGN databases. | [Project](https://forceply.com/libraries/pgnvault) · [crates.io](https://crates.io/crates/pgnvault) |
+| [**ScidVault**](https://github.com/forceply/scidvault) | Native SCID v3/v4/v5 reading, query execution and staged SI4 export. | [Project](https://forceply.com/libraries/scidvault) · [crates.io](https://crates.io/crates/scidvault) |
 
-Each listed library is independently usable and MIT-licensed. See its repository for the exact license, supported features and release notes.
+Six published library families, seven repositories, all MIT-licensed. Use one library or combine them. See the individual projects for release versions, API coverage and performance evidence.
 
 ## One ecosystem, independent libraries
 
-GigaChess for TypeScript and Rust share the **Board96** position representation and **moves2** move encoding. GigaBoard builds on the TypeScript rules engine; ChessDB uses the Rust foundation; CBVault implements native chess data access through ChessDB contracts. Use a single library or combine them where it makes sense.
+GigaChess for TypeScript and Rust share the **Board96** position representation and **moves2** encoding. GigaBoard builds on the TypeScript engine. ChessDB uses the Rust foundation; CBVault, PgnVault and ScidVault implement native access to distinct game formats through versioned ChessDB contracts. PgnVault Core can also be used by itself.
 
-[Explore the architecture →](https://forceply.com/ecosystem)
+[Explore the architecture](https://forceply.com/ecosystem) · [Check version compatibility](https://forceply.com/developers#compatibility) · [Try the interactive board](https://forceply.com/playground)
 
 ## Contribute
 
