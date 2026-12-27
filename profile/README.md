@@ -1,8 +1,8 @@
 <p align="center">
   <a href="https://forceply.com">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/forceply/.github/main/profile/assets/forceply-dark.webp">
-      <img src="https://raw.githubusercontent.com/forceply/.github/main/profile/assets/forceply-light.webp" width="112" alt="ForcePly">
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/forceply/.github/main/profile/assets/forceply-wordmark-dark.webp">
+      <img src="https://raw.githubusercontent.com/forceply/.github/main/profile/assets/forceply-wordmark-light.webp" width="560" alt="ForcePly">
     </picture>
   </a>
 </p>
