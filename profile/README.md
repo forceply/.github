@@ -10,7 +10,7 @@
 <h1 align="center">Powering chess.</h1>
 
 <p align="center">
-  Open-source building blocks for chess software: fast rules engines, accessible boards, native database readers and interoperable data APIs.
+  Open-source building blocks for chess software: fast rules engines, accessible boards, native database readers, transactional storage and interoperable data APIs.
 </p>
 
 <p align="center">
@@ -32,11 +32,13 @@
 | [**PgnVault**](https://github.com/forceply/pgnvault) | Fast, lossless PGN processing; streaming, legal replay and editable PGN databases. | [Project](https://forceply.com/libraries/pgnvault) · [crates.io](https://crates.io/crates/pgnvault) |
 | [**ScidVault**](https://github.com/forceply/scidvault) | Native SCID v3/v4/v5 reading, query execution and staged SI4 export. | [Project](https://forceply.com/libraries/scidvault) · [crates.io](https://crates.io/crates/scidvault) |
 
-Six published library families, seven repositories, all MIT-licensed. Use one library or combine them. See the individual projects for release versions, API coverage and performance evidence.
+| [**PlyByte**](https://github.com/forceply/plybyte) | Transactional native chess storage, three profiles, exact search and opening exploration. | [Project](https://forceply.com/libraries/plybyte) · [crates.io](https://crates.io/crates/plybyte) |
+
+Seven published library families, eight repositories, all MIT-licensed. Use one library or combine them. See the individual projects for release versions, API coverage and performance evidence.
 
 ## One ecosystem, independent libraries
 
-GigaChess for TypeScript and Rust share the **Board96** position representation and **moves2** encoding. GigaBoard builds on the TypeScript engine. ChessDB uses the Rust foundation; CBVault, PgnVault and ScidVault implement native access to distinct game formats through versioned ChessDB contracts. PgnVault Core can also be used by itself.
+GigaChess for TypeScript and Rust share the **Board96** position representation and **moves2** encoding. GigaBoard builds on the TypeScript engine. ChessDB uses the Rust foundation; CBVault, PgnVault and ScidVault implement native access to distinct game formats through versioned ChessDB contracts. PgnVault Core can also be used by itself. PlyByte provides transactional .pbyte storage with shared ChessDB queries and PgnVault interchange.
 
 [Explore the architecture](https://forceply.com/ecosystem) · [Check version compatibility](https://forceply.com/developers#compatibility) · [Try the interactive board](https://forceply.com/playground)
 
