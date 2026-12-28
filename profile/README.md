@@ -35,7 +35,7 @@
 | :-- | :-- | :-- |
 | [**GigaBoard**](https://github.com/forceply/gigaboard) | Accessible React chessboard, animation and server rendering. | [Project](https://forceply.com/libraries/gigaboard) · [npm](https://www.npmjs.com/package/gigaboard) |
 
-### Game Data & Storage
+### Chess Databases
 
 | Library | What it provides | Explore |
 | :-- | :-- | :-- |
@@ -45,7 +45,7 @@
 | [**PgnVault**](https://github.com/forceply/pgnvault) | Fast, lossless PGN processing; streaming, legal replay and editable PGN databases. | [Project](https://forceply.com/libraries/pgnvault) · [crates.io](https://crates.io/crates/pgnvault) |
 | [**PlyByte**](https://github.com/forceply/plybyte) | Transactional native chess storage, three profiles, exact search and opening exploration. | [Project](https://forceply.com/libraries/plybyte) · [crates.io](https://crates.io/crates/plybyte) |
 
-### Chess Data & Integration
+### Data Integration
 
 | Library | What it provides | Explore |
 | :-- | :-- | :-- |
