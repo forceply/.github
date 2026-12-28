@@ -25,7 +25,7 @@
 | Library | What it provides | Explore |
 | :-- | :-- | :-- |
 | [**GigaChess (JS/TS)**](https://github.com/forceply/gigachess) | Pure TypeScript rules, legal moves, game processing and binary replay. | [Project](https://forceply.com/libraries/gigachess) · [npm](https://www.npmjs.com/package/gigachess) |
-| [**GigaChess Rust**](https://github.com/forceply/gigachess-rs) | Native rules, bitboards, Chess960 and compact replay primitives. | [Project](https://forceply.com/libraries/gigachess) · [crates.io](https://crates.io/crates/gigachess) |
+| [**GigaChess Rust**](https://github.com/forceply/gigachess-rs) | Native rules, bitboards, Chess960 and compact replay primitives. | [Project](https://forceply.com/libraries/gigachess-rs) · [crates.io](https://crates.io/crates/gigachess) |
 | [**GigaBoard**](https://github.com/forceply/gigaboard) | Accessible React chessboard, animation and server rendering. | [Project](https://forceply.com/libraries/gigaboard) · [npm](https://www.npmjs.com/package/gigaboard) |
 | [**ChessDB**](https://github.com/forceply/chessdb) | Shared Rust database contracts, typed queries and execution primitives. | [Project](https://forceply.com/libraries/chessdb) · [crates.io](https://crates.io/crates/chessdb) |
 | [**CBVault**](https://github.com/itshak/cbvault) | Native read-only ChessBase databases, opening books and archives. | [Project](https://forceply.com/libraries/cbvault) · [crates.io](https://crates.io/crates/cbvault) |
@@ -34,7 +34,7 @@
 
 | [**PlyByte**](https://github.com/forceply/plybyte) | Transactional native chess storage, three profiles, exact search and opening exploration. | [Project](https://forceply.com/libraries/plybyte) · [crates.io](https://crates.io/crates/plybyte) |
 
-Seven published library families, eight repositories, all MIT-licensed. Use one library or combine them. See the individual projects for release versions, API coverage and performance evidence.
+Eight published libraries, all MIT-licensed. Use one library or combine them. See the individual projects for release versions, API coverage and performance evidence.
 
 ## One ecosystem, independent libraries
 
