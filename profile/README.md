@@ -49,7 +49,7 @@
 
 | Library | What it provides | Explore |
 | :-- | :-- | :-- |
-| [**PlyResults**](https://github.com/forceply/plyresults) | Typed tournament standings, starting lists, pairings and schedules from official Chess-results exports. | [crates.io](https://crates.io/crates/plyresults/0.1.0) · [npm](https://www.npmjs.com/package/plyresults/v/0.1.0) |
+| [**PlyResults**](https://github.com/forceply/plyresults) | Typed tournament standings, starting lists, pairings and schedules from official Chess-results exports. | [Project](https://forceply.com/libraries/plyresults) · [crates.io](https://crates.io/crates/plyresults/0.1.0) · [npm](https://www.npmjs.com/package/plyresults/v/0.1.0) |
 
 Nine published libraries, all MIT-licensed. Use one library or combine them. See the individual projects for release versions, API coverage and performance evidence. PlyResults 0.1.0 is available now; its live-room derivation is still in development.
 
