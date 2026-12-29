@@ -30,7 +30,7 @@ Independent MIT-licensed libraries. Use just the one you need, or combine them t
 | Library | What it provides | Published |
 | :-- | :-- | :-- |
 | <img src="https://raw.githubusercontent.com/forceply/.github/main/profile/assets/gigachess.webp" width="36" height="36" alt=""> **[GigaChess&nbsp;JS](https://github.com/forceply/gigachess)** | Pure TypeScript chess rules, compact replay, Chess960, compatibility APIs. Zero runtime dependencies. [Project](https://forceply.com/libraries/gigachess) | [npm 0.10.0](https://www.npmjs.com/package/gigachess/v/0.10.0) |
-| <img src="https://raw.githubusercontent.com/forceply/.github/main/profile/assets/gigachess.webp" width="36" height="36" alt=""> **[GigaChess Rust](https://github.com/forceply/gigachess-rs)** | Native bitboards, move generation, Chess960 and checked binary replay. [Project](https://forceply.com/libraries/gigachess-rs) | [crate 0.6.1](https://crates.io/crates/gigachess/0.6.1) |
+| <img src="https://raw.githubusercontent.com/forceply/.github/main/profile/assets/gigachess.webp" width="36" height="36" alt=""> **[GigaChess&nbsp;Rust](https://github.com/forceply/gigachess-rs)** | Native bitboards, move generation, Chess960 and checked binary replay. [Project](https://forceply.com/libraries/gigachess-rs) | [crate 0.6.1](https://crates.io/crates/gigachess/0.6.1) |
 | <img src="https://raw.githubusercontent.com/forceply/.github/main/profile/assets/gigaboard.webp" width="36" height="36" alt=""> **[GigaBoard](https://github.com/forceply/gigaboard)** | Accessible React chessboard with keyboard navigation, screen-reader announcements and native GigaChess integration. [Project](https://forceply.com/libraries/gigaboard) | [npm 1.10.2](https://www.npmjs.com/package/gigaboard/v/1.10.2) |
 
 ### Game data & storage
@@ -60,7 +60,7 @@ Independent MIT-licensed libraries. Use just the one you need, or combine them t
 We compare equivalent operations and complete workflows, publish the actual package versions, output parity, timing methodology and limitations, and retain slower results as well as wins.
 
 - [GigaChess&nbsp;JS](https://forceply.com/benchmarks/gigachess): native and compatibility API measurements against chess.js and chessops.
-- [GigaChess Rust](https://forceply.com/benchmarks/gigachess-rs): checked replay of one million real games against Shakmaty.
+- [GigaChess&nbsp;Rust](https://forceply.com/benchmarks/gigachess-rs): checked replay of one million real games against Shakmaty.
 - [PgnVault](https://forceply.com/benchmarks/pgnvault): real million-game legal replay against pgn-reader + Shakmaty, plus exact native import and export workloads.
 - [PlyLab](https://github.com/forceply/plylab): public independent correctness, interoperability and reproducible competitive performance infrastructure. An engineering laboratory under development, not a runtime dependency or a flagship product.
 
